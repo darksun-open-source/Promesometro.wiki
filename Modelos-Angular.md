@@ -27,4 +27,5 @@ export class Partido {
             public correo: string,
             public password: string
         ){}
-    }```
+    }
+```
