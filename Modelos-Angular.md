@@ -1,5 +1,5 @@
 # Modelo Promesas Por Categoria
-``` json
+``` typescript
     export class promesasXCa {
         constructor(
             public categoria: string
