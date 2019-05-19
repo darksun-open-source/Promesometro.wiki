@@ -65,6 +65,6 @@
 
 ## Obtener Partidos
 **Endpoint:** https://2nq4yok6i3.execute-api.us-east-1.amazonaws.com/dev/obtener-partidos
-**PUT**
+**GET**
 
 - Falta setear configuraciones para angular, por ahora funciona solo asi, devuelve todos los partidos con toda su data
