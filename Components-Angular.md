@@ -1,0 +1,37 @@
+# Promesas Por Categoria
+
+``` typescript
+
+import { Component, OnInit } from '@angular/core';
+import { PromesasXCategoriaService } from '../../services/PromesasXCategoria.service';
+import { promesasXCategoria } from 'src/app/models/promesasXCa.model';
+
+@Component({
+  selector: 'app-PromesasXCategoria',
+  templateUrl: './PromesasXCategoria.component.html',
+  styleUrls: ['./PromesasXCategoria.component.scss'],
+  providers: [PromesasXCategoriaService ]
+})
+export class PromesasXCategoriaComponent implements OnInit {
+  public basic: boolean = false;
+  public PromesasXCa: promesasXCategoria ;
+  constructor(public _promesasXCategoriaService: PromesasXCategoriaService ) {
+   this.PromesasXCa = new promesasXCa("");
+ }
+
+  ngOnInit() {
+  }
+
+  postPromesaXCategoria(){
+    this._promesasXCategoriaService.postPromesaPorCategoria(this.PromesasXCa).subscribe(
+      response=>{
+        console.log(response)
+      }
+    )
+  }
+
+
+}
+
+
+```
