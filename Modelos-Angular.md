@@ -1,13 +1,6 @@
-# Modelo Promesas Por Categoria
-``` typescript
-    export class promesasXCa {
-        constructor(
-            public categoria: string
-        ){}
-    }
-```
 
-# Agregar Partido
+
+# Partido
 
 ``` typescript
 
@@ -19,7 +12,7 @@ export class Partido {
     }
 ```
 
-# Agregar Usuario
+# Usuario
 ```typescript
     export class Usuario {
         constructor(
@@ -29,7 +22,7 @@ export class Partido {
         ){}
     }
 ```
-# Agregar Promesa
+# Promesa
 ```typescript
     export class Promesa {
         constructor(
@@ -44,7 +37,7 @@ export class Partido {
     }
 ```
 
-# Agregar Candidato
+# Candidato
 ```typescript
     export class Candidato {
         constructor(
