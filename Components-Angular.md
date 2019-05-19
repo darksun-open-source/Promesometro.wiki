@@ -35,3 +35,9 @@ export class PromesasXCategoriaComponent implements OnInit {
 
 
 ```
+
+
+``` html
+<button class="btn btn-outline"  (click)="basic = true">Regular</button>
+
+```
