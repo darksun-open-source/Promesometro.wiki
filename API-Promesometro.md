@@ -93,7 +93,7 @@
 
 - Algún detalle lo comentamos
 
-## Obtener Promesas por Candidato
+## Obtener Candidatos Por Partido
 **Endpoint:** https://qleew39zyh.execute-api.us-east-1.amazonaws.com/dev/obtener-candidatos-por-partido
 **POST**
 
