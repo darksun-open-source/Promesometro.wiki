@@ -32,7 +32,7 @@ export class Partido {
             public descripcion: string,
             public avance: number,
             public categoria: string,
-            public evidencia: string
+            public evidencia: []
         ){}
     }
 ```
