@@ -7,7 +7,8 @@
 export class Partido {
         constructor(
             public nombre: string,
-            public imagen: string
+            public imagen: string,
+            public candidatos: []
         ){}
     }
 ```
