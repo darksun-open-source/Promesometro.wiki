@@ -71,7 +71,7 @@
 
 ## Obtener Promesas por Categorias (General)
 **Endpoint:** https://dicc5xf090.execute-api.us-east-1.amazonaws.com/dev/obtener-promesas-por-categoria
-**PUT**
+**POST**
 
 ``` json
 {
