@@ -1,0 +1,60 @@
+### **Guia sobre los Endpoints**
+
+***
+
+## Agregar Partido
+**Endpoint:** https://tx5w1rhijb.execute-api.us-east-1.amazonaws.com/dev/agregar-partido
+
+``` json
+{
+  "nombre": "nombre candidato",
+  "imagen": "none"
+}
+```
+
+- El valor de la imagen es 'none' si no se provee, de lo contrario se debera de usar S3 y se mandara el nombre/ruta
+- Por defecto el array de candidatos se inicia vacio ([ ])
+
+## Agregar usuario
+**Endpoint:** https://4na0x4lbag.execute-api.us-east-1.amazonaws.com/dev/agregar-usuario
+
+``` json
+{
+  "nombre": "nombre candidato",
+  "correo": "este es primaria",
+  "password": "ULTRA_SECRETO"
+}
+```
+
+- Se debera de usar bcrypt, quedamos a testeo
+
+## Agregar Promesa
+**Endpoint:** https://qpx8rw5rf9.execute-api.us-east-1.amazonaws.com/dev/agregar-promesa
+
+``` json
+{
+  "nombre": "nombre",
+  "candidato": "candidato",
+  "titulo": "titulo",
+  "descripcion": "descripcion",
+  "avance": 12,
+  "categoria": "categoria",
+  "evidencia": "evidencia"
+}
+```
+
+- Algún detalle lo comentamos
+
+## Agregar Candidato
+**Endpoint:** https://xg6zjcp8dh.execute-api.us-east-1.amazonaws.com/dev/agregar-candidatos
+
+``` json
+{
+  "nombrePartido": "Humanista",
+  "nombre": "CandidatoX",
+  "imagen": "none",
+  "rol": "Presidente"
+}
+```
+
+- Algún detalle lo comentamos
