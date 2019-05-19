@@ -68,3 +68,15 @@
 **GET**
 
 - Falta setear configuraciones para angular, por ahora funciona solo asi, devuelve todos los partidos con toda su data
+
+## Obtener Promesas por Categorias (General)
+**Endpoint:** https://dicc5xf090.execute-api.us-east-1.amazonaws.com/dev/obtener-promesas-por-categoria
+**PUT**
+
+``` json
+{
+  "categoria": "Salud",
+}
+```
+
+- Algún detalle lo comentamos
