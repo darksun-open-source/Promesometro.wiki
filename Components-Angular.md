@@ -4,7 +4,8 @@
 
 import { Component, OnInit } from '@angular/core';
 import { PromesasPorCategoriaService} from '../../services/PromesasPorCategoria.service';
-import { promesasXCategoria } from 'src/app/models/promesasXCa.model';
+import { Promesa } from 'src/app/models/Promesa.model';
+
 
 @Component({
   selector: 'app-PromesasXCategoria',
@@ -16,7 +17,7 @@ export class PromesasXCategoriaComponent implements OnInit {
   public basic: boolean = false;
   public PromesasXCa: promesasXCategoria ;
   constructor(public _promesasXCategoriaService: PromesasPorCategoriaService) {
-   this.PromesasXCa = new promesasXCa("");
+   this.PromesasXCa = new Promesa("","","","",0,"",[]);
  }
 
   ngOnInit() {
