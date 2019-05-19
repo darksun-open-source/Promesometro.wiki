@@ -4,7 +4,7 @@
 
 ## Agregar Partido
 **Endpoint:** https://tx5w1rhijb.execute-api.us-east-1.amazonaws.com/dev/agregar-partido
-# POST
+**POST**
 
 ``` json
 {
@@ -18,7 +18,7 @@
 
 ## Agregar usuario
 **Endpoint:** https://4na0x4lbag.execute-api.us-east-1.amazonaws.com/dev/agregar-usuario
-# POST
+**POST**
 
 ``` json
 {
@@ -32,7 +32,7 @@
 
 ## Agregar Promesa
 **Endpoint:** https://qpx8rw5rf9.execute-api.us-east-1.amazonaws.com/dev/agregar-promesa
-# POST
+**POST**
 
 ``` json
 {
@@ -50,7 +50,7 @@
 
 ## Agregar Candidato
 **Endpoint:** https://xg6zjcp8dh.execute-api.us-east-1.amazonaws.com/dev/agregar-candidatos
-# PUT
+**PUT**
 
 ``` json
 {
