@@ -80,3 +80,15 @@
 ```
 
 - Algún detalle lo comentamos
+
+## Obtener Promesas por Candidato
+**Endpoint:** https://gwea09by07.execute-api.us-east-1.amazonaws.com/dev/obtener-promesas-por-candidato
+**POST**
+
+``` json
+{
+  "candidato": "CandidatoX",
+}
+```
+
+- Algún detalle lo comentamos
