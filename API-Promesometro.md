@@ -92,3 +92,15 @@
 ```
 
 - Algún detalle lo comentamos
+
+## Obtener Promesas por Candidato
+**Endpoint:** https://qleew39zyh.execute-api.us-east-1.amazonaws.com/dev/obtener-candidatos-por-partido
+**POST**
+
+``` json
+{
+  "partido": "Humanista",
+}
+```
+
+- Algún detalle lo comentamos
