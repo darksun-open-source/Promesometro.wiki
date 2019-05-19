@@ -3,19 +3,19 @@
 ``` typescript
 
 import { Component, OnInit } from '@angular/core';
-import { PromesasXCategoriaService } from '../../services/PromesasXCategoria.service';
+import { PromesasPorCategoriaService} from '../../services/PromesasPorCategoria.service';
 import { promesasXCategoria } from 'src/app/models/promesasXCa.model';
 
 @Component({
   selector: 'app-PromesasXCategoria',
   templateUrl: './PromesasXCategoria.component.html',
   styleUrls: ['./PromesasXCategoria.component.scss'],
-  providers: [PromesasXCategoriaService ]
+  providers: [PromesasPorCategoriaService]
 })
 export class PromesasXCategoriaComponent implements OnInit {
   public basic: boolean = false;
   public PromesasXCa: promesasXCategoria ;
-  constructor(public _promesasXCategoriaService: PromesasXCategoriaService ) {
+  constructor(public _promesasXCategoriaService: PromesasPorCategoriaService) {
    this.PromesasXCa = new promesasXCa("");
  }
 
